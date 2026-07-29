@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run tasks.php with argument",
+            "type": "php",
+            "request": "launch",
+            "program": "${workspaceFolder}/tasks.php",
+            "args": ["1"], 
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
